@@ -3,6 +3,9 @@
 # 只在构建时运行；public/policy/ 加入 git 忽略，避免双份漂移。
 set -euo pipefail
 
+cd "$(dirname "$0")/.."
+
+rm -rf public/policy
 mkdir -p public/policy
 cp about/privacy-policy.md public/policy/privacy_policy_zh.md
 cp en/about/privacy-policy.md public/policy/privacy_policy_en.md
