@@ -122,7 +122,7 @@ Permissions requested by the app and their purposes:
 
 ## 9. International Data Transfer
 
-If you are located outside of China, your data may be transferred to other countries/regions for processing. We will ensure that such transfers comply with applicable data protection laws.
+Since all Mindra data is stored locally on your device, we do not transfer any data across borders.
 
 ## 10. Privacy Policy Updates
 
