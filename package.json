@@ -1,9 +1,10 @@
 {
   "name": "mindra-site",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "vitepress dev",
-    "build": "sh scripts/sync-policy-md.sh && vitepress build",
+    "build": "bash scripts/sync-policy-md.sh && vitepress build",
     "preview": "vitepress preview",
     "deploy": "pnpm build && wrangler pages deploy"
   },
