@@ -50,7 +50,7 @@ We use the collected information for the following purposes:
 - Provide app features and services
 
 ### 3.2 App Improvement
-- Analyze app usage to improve user experience
+- Maintain and improve app functionality
 - Fix bugs and technical issues
 - Develop new features and services
 
