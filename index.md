@@ -7,6 +7,9 @@ hero:
   tagline: 专业的冥想与正念应用。导入您喜爱的音视频内容，配合自然音效，随时开始一段静心时光。
   actions:
     - theme: brand
+      text: 下载应用
+      link: https://github.com/gonewx/mindra/releases
+    - theme: alt
       text: 常见问题
       link: /about/faq
     - theme: alt

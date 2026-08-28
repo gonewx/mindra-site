@@ -7,6 +7,9 @@ hero:
   tagline: A professional meditation and mindfulness app. Import your favorite audio and video content, blend in nature sounds, and start a moment of calm anytime.
   actions:
     - theme: brand
+      text: Download
+      link: https://github.com/gonewx/mindra/releases
+    - theme: alt
       text: FAQ
       link: /en/about/faq
     - theme: alt
@@ -16,11 +19,11 @@ hero:
 features:
   - icon: 🧘
     title: Meditation Practice
-    details: Import audio and video from local files or the network, focus timer, and record every session.
+    details: Import audio and video from local files or the network, with a focus timer, and record every session.
   - icon: 🌿
     title: Nature Sounds
     details: Mix and overlay ambient sounds like rain and ocean waves to create your own relaxing atmosphere.
   - icon: 📊
     title: Practice Statistics
-    details: Track practice duration and progress, and witness your growth in calmness.
+    details: Track practice duration and progress, and see yourself grow calmer over time.
 ---

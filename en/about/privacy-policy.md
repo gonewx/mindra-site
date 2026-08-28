@@ -1,6 +1,6 @@
 # Mindra Privacy Policy
 
-**Effective Date: January 1, 2025**
+**Effective Date: January 1, 2026**
 
 ## 1. Overview
 
@@ -19,11 +19,9 @@ Welcome to Mindra ("we," "app," or "service"). Mindra is a professional meditati
 **Device Information:**
 - Device model, operating system version
 - App version information
-- Device unique identifiers (for proper app functionality)
 
 **Usage Data:**
 - Meditation session records (duration, frequency, type)
-- App usage statistics (feature usage, preference settings)
 - Progress and achievement data
 
 **User-Generated Content:**
@@ -31,13 +29,14 @@ Welcome to Mindra ("we," "app," or "service"). Mindra is a professional meditati
 - Favorited meditation content
 - Personalized settings and preferences
 
+All of the above data is stored only on your local device. Mindra contains no analytics or statistics components and never uploads this data to any server.
+
 ### 2.2 Information We Do Not Collect
 
 We commit to not collecting the following sensitive information:
 - Personal identity information such as real names, phone numbers, email addresses
 - Location information
 - Contact information
-- Camera and microphone data (unless you actively use related features)
 - Usage data from other apps
 
 ## 3. Information Usage
@@ -84,18 +83,15 @@ We commit to not selling, trading, or transferring your personal information to 
 - Response to lawful requests from government authorities
 
 ### 5.2 Service Providers
-We may share necessary technical data with the following types of third-party service providers:
-- App analytics services (to improve app performance)
-- Cloud storage services (if you choose to use cloud sync features)
-
-All third-party service providers must comply with strict data protection agreements.
+Mindra does not integrate any third-party analytics, advertising, or cloud sync services, and never sends your data to any service providers.
 
 ## 6. Your Rights
 
 ### 6.1 Access and Control
 - View and manage your meditation data
 - Modify personal preference settings
-- Export your meditation records
+
+Your data is stored in a local database. Please back it up yourself before uninstalling the app.
 
 ### 6.2 Deletion Rights
 - Delete specific meditation records
@@ -143,12 +139,12 @@ If you have any questions or suggestions about this privacy policy, please conta
 
 - Email: support@mindra.gonewx.com
 - Website: https://mindra.gonewx.com
-- Support Page: https://mindra.gonewx.com/support
+- Support Page: https://mindra.gonewx.com/about/faq
 
 We will respond to your inquiries as soon as possible after receiving them.
 
 ---
 
-**Last Updated: January 1, 2025**
+**Last Updated: January 1, 2026**
 
 The Chinese version of this privacy policy is the official version. In case of any discrepancy between the Chinese and English versions, the Chinese version shall prevail.
