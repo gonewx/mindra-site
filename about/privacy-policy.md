@@ -8,7 +8,7 @@
 
 **开发者信息：**
 - 应用名称：Mindra
-- 包名：com.mindra.app
+- 包名：com.gonewx.mindra.app
 - 联系邮箱：support@mindra.gonewx.com
 - 官方网站：https://mindra.gonewx.com
 

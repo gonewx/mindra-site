@@ -8,7 +8,7 @@ Welcome to Mindra ("we," "app," or "service"). Mindra is a professional meditati
 
 **Developer Information:**
 - App Name: Mindra
-- Package Name: com.mindra.app
+- Package Name: com.gonewx.mindra.app
 - Contact Email: support@mindra.gonewx.com
 - Official Website: https://mindra.gonewx.com
 
