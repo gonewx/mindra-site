@@ -2,7 +2,7 @@
 
 ## What is Mindra?
 
-Mindra is a professional meditation and mindfulness app that helps you find calm and focus in a fast-paced life. It supports importing meditation audio and video from local files or network URLs, with nature sound mixing and practice statistics.
+Mindra is a professional meditation and mindfulness app that helps you find calm and focus in a fast-paced life. It supports importing meditation audio from local files or network URLs, with nature sound mixing and practice statistics.
 
 ## Which platforms does Mindra support?
 
@@ -18,7 +18,7 @@ All your data (meditation content, session records, settings) is stored locally 
 
 ## What content formats are supported?
 
-Both audio and video are supported. You can import from local files or add network URLs.
+Audio formats such as MP3, AAC, WAV, FLAC, M4A, and OGG are supported. You can import from local files or add audio URLs. Video is not currently supported.
 
 ## Can I mix ambient sounds?
 

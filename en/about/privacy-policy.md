@@ -84,7 +84,6 @@ Mindra does not integrate any third-party analytics, advertising, or cloud sync 
 
 ### 5.3 Network Requests
 The app accesses the network in the cases below. As with visiting any website, the server can see basic connection information such as your IP address. These requests do not include your meditation data:
-- When the app starts, it requests a public configuration file from GitHub (raw.githubusercontent.com)
 - When you open the privacy policy, it loads the latest version from our website, mindra.gonewx.com
 - When you play media added by URL, or its cover image is loaded, it accesses the URL you entered. Prefer URLs starting with https; content sent over http is not encrypted
 

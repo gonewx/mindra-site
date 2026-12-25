@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Effective Date**: January 1, 2026
+**Effective Date**: December 24, 2026
 
 ## 1. Acceptance of Terms
 
@@ -10,8 +10,8 @@ Welcome to Mindra ("the App" or "we"). By downloading, installing, or using the 
 
 Mindra is a meditation and mindfulness app that provides:
 
-- Importing and managing meditation audio and video content from local files or network URLs
-- Audio/video playback with background playback support
+- Importing and managing meditation audio content from local files or network URLs
+- Audio playback with background playback support
 - Meditation session timing, records, and statistics
 - Nature sound mixing and ambient sound overlay
 - Theme and interface customization
