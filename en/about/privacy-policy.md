@@ -1,6 +1,6 @@
 # Mindra Privacy Policy
 
-**Effective Date: January 1, 2026**
+**Effective Date: December 24, 2026**
 
 ## 1. Overview
 
@@ -14,11 +14,7 @@ Welcome to Mindra ("we," "app," or "service"). Mindra is a professional meditati
 
 ## 2. Information Collection
 
-### 2.1 Types of Information We Collect
-
-**Device Information:**
-- Device model, operating system version
-- App version information
+### 2.1 Information the App Saves on Your Device
 
 **Usage Data:**
 - Meditation session records (duration, frequency, type)
@@ -27,9 +23,10 @@ Welcome to Mindra ("we," "app," or "service"). Mindra is a professional meditati
 **User-Generated Content:**
 - Personal meditation goal settings
 - Favorited meditation content
+- Audio and video files you import, or media URLs you enter
 - Personalized settings and preferences
 
-All of the above data is stored only on your local device. Mindra contains no analytics or statistics components and never uploads this data to any server.
+This data is stored locally on your device and we cannot access it. Mindra contains no analytics or statistics components and never uploads this data to our servers. Your device may include some of it in system backups; see 4.2.
 
 ### 2.2 Information We Do Not Collect
 
@@ -50,29 +47,29 @@ We use the collected information for the following purposes:
 - Provide app features and services
 
 ### 3.2 App Improvement
-- Maintain and improve app functionality
-- Fix bugs and technical issues
-- Develop new features and services
+Mindra does not automatically send us usage data or error reports. We use information to troubleshoot and improve the app only when you contact us and choose to provide it.
 
 ### 3.3 Notification Services
-- Send meditation reminder notifications
-- Provide important app update information
+- Send meditation reminders at the times you set. Reminders are triggered locally on your device and do not pass through any server
 
 ## 4. Information Storage and Security
 
 ### 4.1 Local Storage
-- Your meditation data is primarily stored locally on your device
+- Your meditation data is stored locally on your device
 - Uses SQLite database for local data management
 - Data is protected through app sandbox mechanisms
 
-### 4.2 Data Security Measures
-- Employs industry-standard encryption technology to protect data transmission
-- Implements access control and permission management
-- Conducts regular security reviews and updates
+### 4.2 System Backups
+If system backup is turned on for your device, app data may be saved to your own account as part of that backup. It is handled by Google or Apple under their privacy policies, and we cannot access it:
+- Android: meditation records, the media list, and settings may be backed up to your Google Account. Imported audio and video files are not included
+- iOS: app data, including imported audio and video files, may be backed up to your iCloud account or computer
+
+You can turn off backups or delete existing ones in your system settings.
 
 ### 4.3 Data Retention
 - Local data will be retained until you delete the app or manually clear data
-- You can clear all personal data at any time through app settings
+- You can clear all data on this device at any time in the app under "Profile → Data Management → Clear All Data"
+- Clearing data on the device does not immediately delete copies in system backups. To delete those, use your system settings
 
 ## 5. Information Sharing
 
@@ -83,7 +80,13 @@ We commit to not selling, trading, or transferring your personal information to 
 - Response to lawful requests from government authorities
 
 ### 5.2 Service Providers
-Mindra does not integrate any third-party analytics, advertising, or cloud sync services, and never sends your data to any service providers.
+Mindra does not integrate any third-party analytics, advertising, or cloud sync services, and never sends your meditation data to any service providers.
+
+### 5.3 Network Requests
+The app accesses the network in the cases below. As with visiting any website, the server can see basic connection information such as your IP address. These requests do not include your meditation data:
+- When the app starts, it requests a public configuration file from GitHub (raw.githubusercontent.com)
+- When you open the privacy policy, it loads the latest version from our website, mindra.gonewx.com
+- When you play media added by URL, or its cover image is loaded, it accesses the URL you entered. Prefer URLs starting with https; content sent over http is not encrypted
 
 ## 6. Your Rights
 
@@ -94,13 +97,13 @@ Mindra does not integrate any third-party analytics, advertising, or cloud sync 
 Your data is stored in a local database. Please back it up yourself before uninstalling the app.
 
 ### 6.2 Deletion Rights
-- Delete specific meditation records
-- Clear all app data
-- Uninstall the app to completely remove all data
+- Delete specific meditation records: go to "Progress → Meditation History → View all" and delete them one by one
+- Clear all app data: go to "Profile → Data Management → Clear All Data"
+- Uninstalling the app removes its data from the device. For copies in system backups, see 4.2
 
 ### 6.3 Notification Control
-- Customize notification settings
-- Turn off push notifications at any time
+- Choose the time and days for meditation reminders
+- Turn off reminder notifications at any time
 
 ## 7. Children's Privacy
 
@@ -110,26 +113,27 @@ Mindra is suitable for users aged 13 and above. We do not knowingly collect pers
 
 Permissions requested by the app and their purposes:
 
-**Required Permissions:**
-- Network access: Download meditation content and app updates
-- Storage permissions: Save meditation audio files and user data
-- Audio permissions: Play meditation audio content
+**Permissions that need your approval:**
+- Notifications: Send meditation reminders and show playback controls. Playback still works if you decline
 
-**Optional Permissions:**
-- Notification permissions: Send meditation reminders
-- Background execution: Play audio in the background
-- Wake lock: Prevent device sleep during playback
+**Permissions granted automatically by the system (Android):**
+- Network access and network state: For the network requests listed in 5.3
+- Foreground service (media playback) and wake lock: Keep playing in the background or when the screen is locked
+- Audio settings: Adjust audio output during playback
+- Run at startup: Reschedule your reminders after the device restarts
+- Vibration: Vibrate for reminders
+
+Local files are imported through the system file picker. The app can read only the files you select and does not need storage permission. The app does not use the microphone or record audio.
 
 ## 9. International Data Transfer
 
-Since all Mindra data is stored locally on your device, we do not transfer any data across borders.
+We do not receive your meditation data, so we do not transfer it across borders. Servers involved in system backups (4.2) and network requests (5.3) may be located outside your country or region and are operated by the respective providers.
 
 ## 10. Privacy Policy Updates
 
 We may update this privacy policy from time to time. For significant changes, we will:
-- Post notifications within the app
-- Update the "Effective Date" on this page
-- Notify you through other appropriate means
+- Update the "Effective Date" on this page. The privacy policy page in the app shows the latest version
+- Mention the change in the app's release notes
 
 We recommend that you regularly review this privacy policy to stay informed of the latest information.
 
@@ -145,6 +149,6 @@ We will respond to your inquiries as soon as possible after receiving them.
 
 ---
 
-**Last Updated: January 1, 2026**
+**Last Updated: December 24, 2026**
 
 The Chinese version of this privacy policy is the official version. In case of any discrepancy between the Chinese and English versions, the Chinese version shall prevail.
